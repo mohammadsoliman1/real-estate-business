@@ -1,0 +1,127 @@
+.ms-value-card {
+    background-color: transparent;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    position: relative;
+}
+
+.ms-value-card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.bm-icon-border {
+    padding: 2rem;
+    border: 1px solid var(--purple-60);
+    border-radius: 50%;
+    max-width: 7.4rem;
+    max-height: 7.4rem;
+}
+
+.bm-icon-border svg {
+    color: var(--purple-75);
+    width: 3.4rem;
+    height: 3.4rem;
+
+}
+
+.ms-value-title {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.ms-value-description {
+    color: #999;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+.ms-right-border::before {
+    position: absolute;
+    left: 100%;
+    content: '';
+    height: 80%;
+    width: 1px;
+    background-color: var(--grey-15);
+    /* border-right: 1px solid var(--grey-15); */
+
+}
+
+.ms-bottom-border::after {
+    position: absolute;
+    top: 105%;
+    right: 1%;
+    content: '';
+    height: 1px;
+    width: 100%;
+    background-color: var(--grey-15);
+}
+
+@media screen and (min-width: 993px) and (max-width: 1919px) {
+    .bm-icon-border {
+        padding: 1.6rem;
+        max-width: 6rem;
+        max-height: 6rem;
+    }
+
+    .bm-icon-border svg {
+        width: 2.8rem;
+        height: 2.8rem;
+
+    }
+}
+
+
+@media screen and (max-width: 992px) {
+
+    .ms-value-title {
+        font-size: 18px;
+    }
+
+    .ms-value-description {
+        font-size: 14px;
+    }
+
+    .ms-right-border {
+        border-right: none;
+    }
+
+    .bm-icon-border {
+        padding: 1.4rem;
+        max-width: 5.2rem;
+        max-height: 5.2rem;
+    }
+
+    .bm-icon-border svg {
+        width: 2.4rem;
+        height: 2.4rem;
+
+    }
+
+    .ms-right-border::before {
+        position: absolute;
+        left: 100%;
+        content: '';
+        height: 0px;
+        width: 0px;
+        background-color: var(--grey-15);
+        /* border-right: 1px solid var(--grey-15); */
+
+    }
+
+    .mobile-before-last::after {
+        position: absolute;
+        top: 105%;
+        right: 1%;
+        content: '';
+        height: 1px;
+        width: 100%;
+        background-color: var(--grey-15);
+    }
+}

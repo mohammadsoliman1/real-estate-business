@@ -1,0 +1,64 @@
+.zs-icon-button {
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--color-white);
+    border: 1px solid var(--grey-15);
+    margin-right: 1rem;
+}
+.zs-icon-button.dark {
+    background-color: var(--grey-08);
+}
+
+.zs-icon-button.darker {
+    background-color: var(--grey-10);
+}
+
+.zs-icon-button.disabled {
+    cursor: not-allowed;
+    background-color: var(--grey-08);
+    color: var(--grey-50);
+}
+
+.zs-icon-button.arrow {
+    width: 5.8rem;
+    height: 5.8rem;
+    font-size:1.8rem;
+}
+
+.zs-icon-button.social {
+    width: 5.2rem;
+    height: 5.2rem;
+    font-size: 2.2rem;
+}
+
+
+@media screen and (max-width: 1440px) {
+    .zs-icon-button.social {
+        width: 4rem;
+        height: 4rem;
+        font-size: 1.8rem;
+    }
+
+    .zs-icon-button.arrow {
+        width: 4.4rem;
+        height: 4.4rem;
+        font-size: 1.4rem;
+    }
+}
+
+@media screen and  (max-width: 992px) {
+    .zs-icon-button.social {
+        width: 6rem;
+        height: 6rem;
+        font-size: 1.8rem;
+    }
+
+    .zs-icon-button.arrow {
+        width: 4.4rem;
+        height: 4.4rem;
+        font-size: 1.4rem;
+    }
+}

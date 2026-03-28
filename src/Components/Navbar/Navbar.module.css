@@ -1,0 +1,68 @@
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 99px;
+    padding: 25.5px 162px;
+    background-color: var(--grey-10);
+}
+
+nav>ul {
+    display: flex;
+    gap: 3rem;
+}
+
+nav .navButtons {
+    display: flex;
+    gap: 1rem;
+}
+
+.drawer {
+    display: none !important;
+}
+
+@media screen and (min-width: 993px) and (max-width: 1919px) {
+
+    /* 
+        Start General Navbar Styling
+    */
+
+    nav {
+        padding: 21.5px 5.5555vw;
+        height: 77px;
+    }
+
+    /* 
+        End General Navbar Styling
+    */
+}
+
+/* ============================================================= */
+
+@media screen and (max-width: 992px) {
+
+    /* 
+        Start General Section Styling
+    */
+
+    nav {
+        padding: 20px 16px;
+        height: 68px;
+    }
+
+    /* 
+        End General Section Styling
+    */
+
+    nav>ul {
+        display: none;
+    }
+
+    .drawer {
+        display: inline-block !important;
+    }
+
+    nav a button {
+        display: none;
+    }
+}

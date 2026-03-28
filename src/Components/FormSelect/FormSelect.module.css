@@ -1,0 +1,84 @@
+.selectGroup {
+    position: relative;
+    margin-top: 50px;
+    width: 100%;
+}
+
+.selectLabel {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 150%;
+}
+
+.selectField {
+    margin-top: 18px;
+    width: 100%;
+    min-height: 50px;
+    border: 1px solid #262626;
+    border-radius: 8px;
+    padding: 22px 20px;
+    font-size: 18px;
+    background-color: #1A1A1A;
+    color: #666666;
+    transition: border-color 0.2s ease-in-out;
+    cursor: pointer;
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+
+.selectField:focus {
+    outline: none;
+    border-color: #703BF7;
+}
+
+.selectField option[disabled] {
+    color: #777777;
+}
+
+.selectField::placeholder {
+    color: #666666;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 20px;
+}
+
+
+@media screen and (min-width: 993px) and (max-width: 1919px) {
+    .selectGroup {
+        margin-top: 30px;
+    }
+
+    .selectLabel {
+        font-weight: 600;
+        font-size: 16px;
+    }
+
+    .selectField {
+        margin-top: 14px;
+        min-height: 50px;
+        padding: 14px 20px;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+
+}
+
+@media screen and (max-width: 992px) {
+
+    .selectGroup {
+        margin-top: 20px;
+    }
+
+    .selectLabel {
+        font-weight: 600;
+        font-size: 16px;
+    }
+
+    .selectField {
+        margin-top: 14px;
+        min-height: 50px;
+        padding: 14px 20px;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+}

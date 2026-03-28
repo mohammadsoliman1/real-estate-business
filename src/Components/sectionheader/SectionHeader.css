@@ -1,0 +1,51 @@
+/*style for Desktop*/
+.section-header {
+    text-align: left;
+}
+
+.section-title {
+    color: var(--color-white);
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 150%;
+}
+
+.section-subtitle {
+    margin-top: 14px;
+    color: var(--grey-60);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+}
+
+/* style for Laptop*/
+@media screen and (min-width: 993px) and (max-width: 1919px) {
+    /* .section-header {
+        padding: 0 88px;
+    } */
+
+    .section-title {
+        font-size: 38px;
+    }
+
+    .section-subtitle {
+        margin-top: 10px;
+        font-size: 16px;
+    }
+}
+
+/* style for Mobile */
+@media screen and (max-width: 992px) and (min-width: 300px) {
+    /* .section-header {
+        padding: 0 16px;
+    } */
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .section-subtitle {
+        margin-top: 6px;
+        font-size: 14px;
+    }
+}

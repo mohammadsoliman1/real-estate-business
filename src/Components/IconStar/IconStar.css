@@ -1,0 +1,33 @@
+.MS-icon-star-container {
+    width: fit-content;
+    background-color: #141414;
+    margin-left: -20px;
+}
+
+.MS-icon-star {
+    width: 68.4px;
+}
+
+
+/* style for Laptop*/
+@media screen and (min-width: 993px) and (max-width: 1919px) {
+    .MS-icon-star-container {
+        margin-left: -10px;
+    }
+
+    .MS-icon-star {
+        width: 54.72px;
+    }
+}
+
+/* style for Mobile */
+@media screen and (max-width: 992px) and (min-width: 300px) {
+    .MS-icon-star-container {
+
+        margin-left: -8px;
+    }
+
+    .MS-icon-star {
+        width: 45.6px;
+    }
+}
